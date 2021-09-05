@@ -9,14 +9,14 @@ In this task we are going to some basic html document using html attributes
 
 ### 1 creating the html document named index.html
 
-![1](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/img1.jpg)
+![1](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/1..jpg)
 
 ### 2 adding all the attributes to the pages
 
 ### creation of paragraph using html tag < p >< /P >
 
 ![2.1](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/img2.jpg)
-![2.2](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/Inkedimg%203_1.jpg)
+![2.2](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/imvdm.jpg)
 
 ### creation of heading using html tag < h1 > < /h1 >
 
