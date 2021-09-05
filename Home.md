@@ -63,6 +63,11 @@ In this task we are going to some basic html document using html attributes
 ![9](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/13.jpg)
 ![9.1](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/13_1.jpg)
 
+###task 2: google task
+### my task is to create front end google page with recent tabs and picture and bell icon in the place of sign in icon.
+
+1 firstly i have  downloaded the source code from the canvas and commented the sign in section then wrote the code for photo and bell icon which are inserted in the place of sign in icon and gave styling using css.
+
 
 
 
