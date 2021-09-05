@@ -67,6 +67,15 @@ In this task we are going to some basic html document using html attributes
 ### my task is to create front end google page with recent tabs and picture and bell icon in the place of sign in icon.
 
 1 firstly i have  downloaded the source code from the canvas and commented the sign in section then wrote the code for photo and bell icon which are inserted in the place of sign in icon and gave styling using css.
+![1.1](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%201/images/1.1.png)
+![1.2](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%201/images/1.2.jpg)
+![1.3](https://github.com/damodarreddy3/ICP_2/tree/main/css%20task%201/images)
+
+2 secondly i have added recent tabs on the place of google search and im feeling lucky icon i have commented the code for this two icons and added additional code for the recent tabs and done styling using css.
+![2.1](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%201/images/2.1.jpg)
+![2.2](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%201/images/2.2.jpg)
+![3.3](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%201/images/3.png)
+
 
 
 
