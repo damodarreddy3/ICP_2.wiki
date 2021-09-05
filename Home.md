@@ -52,23 +52,14 @@ In this task we are going to some basic html document using html attributes
 ![7.6](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/11.2.jpg)
 ![7.7](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/11.3.jpg)
 
-
-
-
-
-
-
-
-
-
 **image tag is used in order to add pictures in the web page
+![8](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/12.1.jpg)
+![8.1](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/11.3.jpg)
 
+**video tag is used in in order to add the video in the web page
+![9](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/13.jpg)
+![9.1](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/13_1.jpg)
 
-
-
-
-
-**video tag is used in oredr to add the video in the web page
 
 
 
