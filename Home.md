@@ -26,8 +26,42 @@ In this task we are going to some basic html document using html attributes
 
 
 **this are the block elements which i have used in this html document
-pre<>
-table<>
-video<>
+<pre></pre>
+<table></table>
+<video></video>
+<p></P>
+
+
+
+
+
+
+
+
+
+** this are the inline elements which i have used in the html document
+<i></i>
+<img></img>
+<span></span>
+<a>
+
+
+
+
+
+
+
+
+**image tag is used in order to add pictures in the web page
+
+
+
+
+
+
+**video tag is used in oredr to add the video in the web page
+
+
+
 
 
