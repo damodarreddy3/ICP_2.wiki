@@ -76,6 +76,13 @@ In this task we are going to some basic html document using html attributes
 ![2.2](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%201/images/2.2.jpg)
 ![3.3](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%201/images/3.png)
 
+### TASK 3
+### This task is all about creating the  3*3 cube shaped color grid with size of 70*70 and center-alignment
+ firstly i have created the structure of the grid container then i have added styling  according to the requirement using css styling as shown in the below images
+![1](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%202/images/1.jpg)
+![2](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%202/images/2.jpg)
+ ### and the out put of this code is
+![20](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%202/images/3.jpg)
 
 
 
