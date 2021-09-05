@@ -26,30 +26,33 @@ In this task we are going to some basic html document using html attributes
 ![5.1](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/7.jpg)
 ![5.2](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/6.jpg)
 
-**used div tag and span tag div tag is created using<div></div> this tag is used for container division and used span tag using this tag <span></span> it is used for highlight in between lines.
+**used div tag and span tag div tag is created using < div >< /div > this tag is used for container division and used span tag using this tag < span >< < 
+ /span > it is used for highlight in between lines.
 
-
-
+![6.1](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/8.jpg)
+![6.2](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/9.jpg)
+![6.3](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/havsjsjfh.jpg)
 
 **this are the block elements which i have used in this html document
-<pre></pre>
-<table></table>
-<video></video>
-<p></P>
-
-
-
-
-
-
-
-
+< pre >< /pre >
+< table >< /table >
+< video >< /video >
+< p >< /P >
+![7.1](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/10.1.jpg)
+![7.2](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/10.2.jpg)
+![7.3](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/10.3.jpg)
+![7.4](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/10.4.jpg)
 
 ** this are the inline elements which i have used in the html document
-<i></i>
-<img></img>
-<span></span>
-<a>
+< i > < /i >
+< img > < /img >
+< span >< /span >
+< a >
+![7.5](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/11.1.jpg)
+![7.6](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/11.2.jpg)
+![7.7](https://github.com/damodarreddy3/ICP_2/blob/main/html/IMAGES/11.3.jpg)
+
+
 
 
 
