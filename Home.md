@@ -74,7 +74,7 @@ In this task we are going to some basic html document using html attributes
 ### 2 secondly i have added recent tabs on the place of google search and im feeling lucky icon i have commented the code for this two icons and added additional code for the recent tabs and done styling using css.
 ![2.1](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%201/images/2.1.jpg)
 ![2.2](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%201/images/2.2.jpg)
-![3.3](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%201/images/3.png)
+![3.3](https://github.com/damodarreddy3/ICP_2/blob/main/css%20task%201/images/5.jpg)
 
 ### TASK 3
 ### This task is all about creating the  3 * 3 cube shaped color grid with size of 70 * 70 and center-alignment
